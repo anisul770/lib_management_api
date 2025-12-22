@@ -1,0 +1,225 @@
+[
+  {
+    "model": "books.borrowrecord",
+    "pk": 1,
+    "fields": {
+      "book": 1,
+      "member": ["admin@gmail.com"],
+      "borrow_date": "2024-12-01T09:00:00Z",
+      "return_date": "2024-12-15T09:00:00Z",
+      "status": "Returned"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 2,
+    "fields": {
+      "book": 2,
+      "member": ["test2@gmail.com"],
+      "borrow_date": "2024-12-02T09:30:00Z",
+      "return_date": "2024-12-16T09:30:00Z",
+      "status": "Returned"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 3,
+    "fields": {
+      "book": 3,
+      "member": ["test@gmail.com"],
+      "borrow_date": "2024-12-03T10:00:00Z",
+      "return_date": "2024-12-17T10:00:00Z",
+      "status": "Overdue"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 4,
+    "fields": {
+      "book": 4,
+      "member": ["admin@gmail.com"],
+      "borrow_date": "2024-12-04T10:30:00Z",
+      "return_date": "2024-12-18T10:30:00Z",
+      "status": "Borrowed"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 5,
+    "fields": {
+      "book": 5,
+      "member": ["test2@gmail.com"],
+      "borrow_date": "2024-12-05T11:00:00Z",
+      "return_date": "2024-12-19T11:00:00Z",
+      "status": "Borrowed"
+    }
+  },
+
+  {
+    "model": "books.borrowrecord",
+    "pk": 6,
+    "fields": {
+      "book": 6,
+      "member": ["test@gmail.com"],
+      "borrow_date": "2024-12-06T11:30:00Z",
+      "return_date": "2024-12-20T11:30:00Z",
+      "status": "Returned"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 7,
+    "fields": {
+      "book": 7,
+      "member": ["admin@gmail.com"],
+      "borrow_date": "2024-12-07T12:00:00Z",
+      "return_date": "2024-12-21T12:00:00Z",
+      "status": "Borrowed"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 8,
+    "fields": {
+      "book": 8,
+      "member": ["test2@gmail.com"],
+      "borrow_date": "2024-12-08T12:30:00Z",
+      "return_date": "2024-12-22T12:30:00Z",
+      "status": "Overdue"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 9,
+    "fields": {
+      "book": 9,
+      "member": ["test@gmail.com"],
+      "borrow_date": "2024-12-09T13:00:00Z",
+      "return_date": "2024-12-23T13:00:00Z",
+      "status": "Borrowed"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 10,
+    "fields": {
+      "book": 10,
+      "member": ["admin@gmail.com"],
+      "borrow_date": "2024-12-10T13:30:00Z",
+      "return_date": "2024-12-24T13:30:00Z",
+      "status": "Returned"
+    }
+  },
+
+  {
+    "model": "books.borrowrecord",
+    "pk": 11,
+    "fields": {
+      "book": 1,
+      "member": ["test2@gmail.com"],
+      "borrow_date": "2025-01-01T09:00:00Z",
+      "return_date": "2025-01-15T09:00:00Z",
+      "status": "Borrowed"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 12,
+    "fields": {
+      "book": 2,
+      "member": ["test@gmail.com"],
+      "borrow_date": "2025-01-02T09:30:00Z",
+      "return_date": "2025-01-16T09:30:00Z",
+      "status": "Borrowed"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 13,
+    "fields": {
+      "book": 3,
+      "member": ["admin@gmail.com"],
+      "borrow_date": "2025-01-03T10:00:00Z",
+      "return_date": "2025-01-17T10:00:00Z",
+      "status": "Returned"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 14,
+    "fields": {
+      "book": 4,
+      "member": ["test2@gmail.com"],
+      "borrow_date": "2025-01-04T10:30:00Z",
+      "return_date": "2025-01-18T10:30:00Z",
+      "status": "Overdue"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 15,
+    "fields": {
+      "book": 5,
+      "member": ["test@gmail.com"],
+      "borrow_date": "2025-01-05T11:00:00Z",
+      "return_date": "2025-01-19T11:00:00Z",
+      "status": "Borrowed"
+    }
+  },
+
+  {
+    "model": "books.borrowrecord",
+    "pk": 16,
+    "fields": {
+      "book": 6,
+      "member": ["admin@gmail.com"],
+      "borrow_date": "2025-01-06T11:30:00Z",
+      "return_date": "2025-01-20T11:30:00Z",
+      "status": "Returned"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 17,
+    "fields": {
+      "book": 7,
+      "member": ["test2@gmail.com"],
+      "borrow_date": "2025-01-07T12:00:00Z",
+      "return_date": "2025-01-21T12:00:00Z",
+      "status": "Borrowed"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 18,
+    "fields": {
+      "book": 8,
+      "member": ["test@gmail.com"],
+      "borrow_date": "2025-01-08T12:30:00Z",
+      "return_date": "2025-01-22T12:30:00Z",
+      "status": "Overdue"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 19,
+    "fields": {
+      "book": 9,
+      "member": ["admin@gmail.com"],
+      "borrow_date": "2025-01-09T13:00:00Z",
+      "return_date": "2025-01-23T13:00:00Z",
+      "status": "Borrowed"
+    }
+  },
+  {
+    "model": "books.borrowrecord",
+    "pk": 20,
+    "fields": {
+      "book": 10,
+      "member": ["test2@gmail.com"],
+      "borrow_date": "2025-01-10T13:30:00Z",
+      "return_date": "2025-01-24T13:30:00Z",
+      "status": "Returned"
+    }
+  }
+]
