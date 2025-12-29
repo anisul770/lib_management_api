@@ -2,6 +2,7 @@ from django.shortcuts import render
 from books.serializers import BookListSerializers,BookUpdateSerializers,BookAddSerializers,BorrowRecordSerializer,CategoryListSerializer
 from books.models import Book,Category,BorrowRecord
 from rest_framework.viewsets import ModelViewSet
+from django.db.models import Count
 # Create your views here.
 
 class BookViewSet(ModelViewSet):
@@ -21,5 +22,5 @@ class BorrowViewSet(ModelViewSet):
     serializer_class = BorrowRecordSerializer
     
 class CategoryViewSet(ModelViewSet):
-    queryset = Category.objects.all()
+    queryset = Category.objects.annotate(total_books = Count("book")).all()
     serializer_class = CategoryListSerializer

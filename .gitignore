@@ -1,2 +1,4 @@
 __pycache__/
 fixture/
+.lib_env/
+.env
